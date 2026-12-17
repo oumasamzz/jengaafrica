@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us | Jenga Africa</title>
+<meta name="description" content="The story of Stichting Jenga Africa, a Dutch foundation working in Kenya.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<nav aria-label="Main">
+ <a class="brand" href="index.html"><img src="assets/logo.png" alt="">JengaAfrica</a>
+ <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+ <ul id="links"><li><a href="programs.html">Programs</a></li><li><a href="get-involved.html">Get Involved</a></li><li><a href="news.html">News</a></li><li><a href="about.html" aria-current=page>About us</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn" href="donate.html">Donate now</a></li></ul>
+</nav>
+<main id="main">
+<section class="hero"><div class="story" aria-hidden="true"><img src="https://jengaafrica.nl/wp-content/uploads/2022/11/Esiteti-Teachers.jpg" alt="" onerror="this.remove()"></div><div class="wrap"><div><p class="kicker">About us</p><h1>From the Netherlands to <span>Kenya</span></h1><p>Jenga is Swahili for “to build or develop”. We are an independent Dutch charity foundation. Drag the globe.</p><div class="row"><a class="btn" href="get-involved.html">Join us</a></div></div>
+<canvas class="scene" id="bridge" aria-label="3D globe showing a bridge between the Netherlands and Kenya"></canvas></div><p class="story-line">Built with teachers and communities.</p></section>
+<div class="beads"></div><section class="light"><div class="wrap"><p class="kicker">Our mission</p><p class="big words">Better health and education for children and their communities.</p></div></section><section class="pin kitenge"><div class="hold"><div class="wrap"><p class="kicker">Keep scrolling</p><h2>Our journey</h2></div><div class="track"><div class="moment" style="--c:var(--pink)"><b>2012</b><h3>Mathare</h3><p>Family and friends visit Millennium School in Mathare and begin to help.</p></div><div class="moment" style="--c:var(--orange)"><b>2013</b><h3>Esiteti</h3><p>A visit to Esiteti School shows the need to help girls stay in school.</p></div><div class="moment" style="--c:var(--sky)"><b>2015</b><h3>Foundation</h3><p>Stichting Jenga Africa is registered in the Netherlands and works directly with schools and communities.</p></div><div class="moment" style="--c:var(--purple)"><b>2025</b><h3>Ten years</h3><p>Marking ten years of building hope together.</p></div><div class="moment" style="--c:var(--pink)"><b>Next</b><h3>With you</h3><p>More students in class, fed, healthy and heard.</p></div></div></div></section><section class="light"><div class="wrap split"><div><h2>How we work</h2><p>We work directly with the people we support. We listen first, act with care and accountability, and follow up on what we start.</p>
+ <p class="mission"><strong>95% of donations go directly to programs.</strong> The team is 3 Dutch volunteers and 5 Kenyan staff.</p><a class="btn" href="https://jengaafrica.nl/annual-records/" target="_blank" rel="noopener">Annual reports</a></div>
+ <div class="frame tilt"><img src="https://jengaafrica.nl/wp-content/uploads/2022/11/Esiteti-Teachers.jpg" alt="Teachers at Esiteti School" loading="lazy" onerror="this.remove()" ></div></div></section>
+</main>
+<div class="news"><div class="wrap split">
+ <div><h3>Stay close to the work</h3><p>Get news from the schools and communities.</p></div>
+ <form name="newsletter" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="newsletter"><input type="email" name="email" placeholder="Your email" aria-label="Your email" required><button class="btn">Sign up</button><output></output></form>
+</div></div>
+<div class="beads"></div>
+<footer class="site"><div class="wrap">
+ <div class="cols">
+  <div><h3>Stichting Jenga Africa</h3><p>Better health and education for children and their communities.</p><address style="margin-top:12px;font-style:normal">Westvoorstraat 1,<br>3262 JP Oud-Beijerland,<br>The Netherlands</address><address style="margin-top:12px;font-style:normal">Postbus 1251,<br>3260 AG Oud-Beijerland</address></div>
+  <div><h3>Explore</h3><a href="programs.html">Programs</a><a href="get-involved.html">Get Involved</a><a href="news.html">News</a><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="donate.html">Donate</a></div>
+  <div><h3>Connect</h3><a href="mailto:pauline@jengaafrica.nl">pauline@jengaafrica.nl</a><a href="mailto:africajenga@gmail.com">africajenga@gmail.com</a><a href="tel:+31611690844">+31 (0)6 11 69 08 44</a><a href="https://www.facebook.com/jenga2Africa/">Facebook</a><a href="https://www.instagram.com/jengaafrica/">Instagram</a></div>
+ </div>
+ <p style="margin-top:30px;opacity:.7">© 2026 Stichting Jenga Africa · KvK 63488159 · RSIN 8552.57.325 · ANBI registered charity</p>
+</div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script defer src="assets/app.js"></script>
+</body>
+</html>
